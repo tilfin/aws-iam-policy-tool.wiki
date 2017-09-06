@@ -1,4 +1,4 @@
-Welcome to the aws-iam-tool wiki!
+Screen shots
 
 ![export-role screen shot](https://raw.githubusercontent.com/wiki/tilfin/aws-iam-tool/images/ss_export-role.png)
 ![export-policy screen shot](https://raw.githubusercontent.com/wiki/tilfin/aws-iam-tool/images/ss_export-policy.png)
